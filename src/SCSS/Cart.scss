@@ -1,0 +1,121 @@
+.cart-container {
+  margin-top: 100px;
+  padding: 20px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+
+  .cart-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .cart-items {
+    flex: 1;
+    min-width: 60%;
+    margin-right: 20px;
+  }
+
+  .cart-header {
+    text-align: center;
+    margin-bottom: 20px;
+
+    h1 {
+      font-size: 24px;
+      color: #333;
+    }
+  }
+
+  .clear-cart-button {
+    background-color: #fc9037;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-bottom: 10px;
+
+    &:hover {
+      background-color: #f9872f;
+    }
+  }
+
+  .payment_button {
+    width: 150px;
+    padding: 10px 20px;
+    background-color: #0070e0;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: none;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+
+    &:hover {
+      background-color: #267fd8;
+    }
+  }
+
+  .cart-summary {
+    flex: 0 1 300px;
+    background-color: #f9f9f9;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    height: 350px;
+    margin-top: 90px;
+
+    h1 {
+      font-size: 20px;
+      color: #333;
+    }
+  }
+
+  .summary {
+    font-size: larger;
+    font-weight: bolder;
+    text-decoration: underline;
+  }
+
+  .amt_details {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: large;
+    background-color: white;
+    border: 2px dotted black;
+    padding: 10px 20px;
+    color: black;
+  }
+
+  .payment-section {
+    margin-top: 20px;
+    text-align: center;
+
+    h2 {
+      font-size: 22px;
+      color: #333;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .cart-content {
+    flex-direction: column;
+  }
+
+  .cart-items {
+    min-width: 100%;
+    margin-right: 0;
+  }
+
+  .cart-summary {
+    margin-top: 20px;
+    flex: none;
+  }
+}
